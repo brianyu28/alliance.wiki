@@ -4,11 +4,6 @@
 
 ### Priority One
 
-Profile
-* Profile page for students and mentors
-** should contain name, partners, overview of fair
-* Link to profile from Roster
-
 Project Approval
 * Submit project for approval
 * Project approval page for admins, also include on admin view of project
