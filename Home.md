@@ -38,3 +38,6 @@ File Uploader
 * create a 'Files' page where uploading files can happen
 
 ### Priority Three
+
+Titles
+* allow owners to change administrator titles
