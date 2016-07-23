@@ -47,6 +47,9 @@ Portal Homepage
 File Uploader
 * create a 'Files' page where uploading files can happen
 
+Page Titles
+* update page title to reflect current status
+
 ### Priority Three
 
 Titles
