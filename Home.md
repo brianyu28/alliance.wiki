@@ -29,6 +29,16 @@ Messenger
 ** Administrators with full access can add anyone to a conversation
 * Add mentor/student conversation to the profile page
 
+Settings
+* Change password
+* Add contacts
+* Change email address
+* Add phone number
+
+Communication Feature
+* Emails
+* Text messages
+
 Portal Homepage
 * Display relevant information
 
