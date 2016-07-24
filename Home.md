@@ -5,8 +5,6 @@
 ### Priority One
 
 Project Approval
-* Submit project for approval
-* Project approval page for admins, also include on admin view of project
 * Add project approval status to profile
 
 Tasks and Progress Report
