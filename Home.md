@@ -19,9 +19,9 @@ Messenger
 * List of current conversations
 * Clicking on a conversation opens a conversation view
 * Starting New Conversations
-** When pairing happens, automatically create conversation
-** Students and mentors can add administrators to a conversation
-** Administrators with full access can add anyone to a conversation
+ * When pairing happens, automatically create conversation
+ * Students and mentors can add administrators to a conversation
+ * Administrators with full access can add anyone to a conversation
 * Add mentor/student conversation to the profile page
 
 Settings
