@@ -50,5 +50,8 @@ Page Titles
 
 ### Priority Three
 
+Push Notifications
+* for new messages
+
 Titles
 * allow owners to change administrator titles
