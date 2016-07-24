@@ -37,6 +37,9 @@ Communication Feature
 Portal Homepage
 * Display relevant information
 
+Security
+* make sure Ajax requests can't submit false info
+
 ### Priority Two
 
 File Uploader
