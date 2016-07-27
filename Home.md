@@ -27,6 +27,7 @@ Portal Homepage
 * Display relevant information
 
 Security
+* admin permissions
 * make sure Ajax requests can't submit false info
 
 ### Priority Two
