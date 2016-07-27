@@ -8,8 +8,6 @@ Project Approval
 * Add project approval status to profile
 
 Tasks and Progress Report
-* Administrators can add tasks
-* Administrators can assign mentors points (viewer by task, viewer by person progress report)
 * Mentors can see their current progress report
 * Add task and progress report to the profile
 
