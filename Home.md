@@ -8,7 +8,6 @@ Project Approval
 * Add project approval status to profile
 
 Tasks and Progress Report
-* Mentors can see their current progress report
 * Add task and progress report to the profile
 
 Messenger
