@@ -4,9 +4,6 @@
 
 ### Priority One
 
-Project Approval
-* Add project approval status to profile
-
 Tasks and Progress Report
 * Add task and progress report to the profile
 
