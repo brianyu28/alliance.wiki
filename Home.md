@@ -12,6 +12,7 @@ Tasks and Progress Report
 
 Messenger
 * Add mentor/student conversation to the profile page
+* Fix administrator permissions on monitoring communication
 
 Settings
 * Change password
