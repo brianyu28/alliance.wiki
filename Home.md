@@ -4,9 +4,6 @@
 
 ### Priority One
 
-Tasks and Progress Report
-* Add task and progress report to the profile
-
 Messenger
 * Add mentor/student conversation to the profile page
 * Fix administrator permissions on monitoring communication
