@@ -4,9 +4,6 @@
 
 ### Priority One
 
-Messenger
-* Add mentor/student conversation to the profile page
-
 Settings
 * Change password
 * Add contacts
