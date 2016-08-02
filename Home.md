@@ -6,7 +6,6 @@
 
 Messenger
 * Add mentor/student conversation to the profile page
-* Fix administrator permissions on monitoring communication
 
 Settings
 * Change password
@@ -22,7 +21,6 @@ Portal Homepage
 * Display relevant information
 
 Security
-* admin permissions
 * make sure Ajax requests can't submit false info
 
 ### Priority Two
