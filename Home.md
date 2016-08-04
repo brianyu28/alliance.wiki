@@ -6,7 +6,6 @@
 
 Settings
 * Add contacts
-* Change email address
 * Add phone number
 
 Communication Feature
