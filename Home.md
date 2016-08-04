@@ -5,7 +5,6 @@
 ### Priority One
 
 Settings
-* Change password
 * Add contacts
 * Change email address
 * Add phone number
