@@ -5,7 +5,6 @@
 ### Priority One
 
 Settings
-* Add contacts
 * Add phone number
 
 Communication Feature
