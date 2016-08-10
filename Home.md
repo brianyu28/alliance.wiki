@@ -8,7 +8,6 @@ Settings
 * Add phone number
 
 Communication Feature
-* Emails
 * Text messages
 
 Portal Homepage
